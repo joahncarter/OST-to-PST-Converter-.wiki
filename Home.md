@@ -1,6 +1,6 @@
 Welcome to the EdbMails OST-to-PST-Converter- wiki!
 
-The [OSt to PST Converter ](https://www.edbmails.com/pages/download-edb-to-pst-edb-to-office-365-edb-to-live-exchange-migrator.html) software enables data recovery from the corrupted OST files into outlook personal files. This recovery software is helpful in recovery and you have lost all hopes to recover information. It converts all types of corrupt files of MS office email clients. It can thoroughly scans the offline contents of OST file and converts the same into the PST file. This has interactive GUI feature which repairs the OST files and helps you to select the one you need to convert into PST file. 
+EdbMails [OST to PST Converter ](https://www.edbmails.com/pages/download-edb-to-pst-edb-to-office-365-edb-to-live-exchange-migrator.html) software enables data recovery from the corrupted OST files into outlook personal files. This recovery software is helpful in recovery and you have lost all hopes to recover information. It converts all types of corrupt files of MS office email clients. It can thoroughly scans the offline contents of OST file and converts the same into the PST file. This has interactive GUI feature which repairs the OST files and helps you to select the one you need to convert into PST file. 
 
 
 Main Features of OST to PST Converter:
